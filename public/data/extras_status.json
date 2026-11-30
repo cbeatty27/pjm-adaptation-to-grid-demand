@@ -1,15 +1,15 @@
 {
- "retrieved_at_utc": "2026-11-23T21:36:11+00:00",
+ "retrieved_at_utc": "2026-11-30T23:28:18+00:00",
  "weather": {
   "ok": true,
   "rows": 6552
  },
  "prices": {
   "ok": true,
-  "rows": 8400
+  "rows": 8460
  },
  "solar923": {
   "ok": true,
-  "rows": 2988
+  "rows": 3033
  }
 }
