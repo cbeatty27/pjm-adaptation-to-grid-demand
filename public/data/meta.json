@@ -1,45 +1,45 @@
 {
-  "retrieved_at_utc": "2026-11-30T22:44:49+00:00",
+  "retrieved_at_utc": "2026-12-07T23:03:56+00:00",
   "routes": {
     "demand": {
       "route": "electricity/rto/region-data",
       "startPeriod": "2019-01-01T00",
-      "endPeriod": "2026-12-01T08",
+      "endPeriod": "2026-12-08T08",
       "facets": [
         "respondent",
         "type"
       ],
-      "rows": 69382
+      "rows": 69550
     },
     "subba": {
       "route": "electricity/rto/region-sub-ba-data",
       "startPeriod": "2019-01-01T00",
-      "endPeriod": "2026-11-30T08",
+      "endPeriod": "2026-12-07T08",
       "facets": [
         "subba",
         "parent"
       ],
-      "rows": 1380980
+      "rows": 1384340
     },
     "fuel": {
       "route": "electricity/rto/fuel-type-data",
       "startPeriod": "2019-01-01T00",
-      "endPeriod": "2026-11-30T07",
+      "endPeriod": "2026-12-07T07",
       "facets": [
         "respondent",
         "fueltype"
       ],
-      "rows": 554871
+      "rows": 556215
     },
     "demand_us": {
       "route": "electricity/rto/region-data",
       "respondent": "US48",
-      "rows": 69383
+      "rows": 69551
     },
     "fuel_us": {
       "route": "electricity/rto/fuel-type-data",
       "respondent": "US48",
-      "rows": 688479
+      "rows": 691143
     }
   },
   "generators_meta": {
@@ -343,9 +343,9 @@
     "removed_since_baseline": 274
   },
   "demand": {
-    "hourly_rows": 100095,
+    "hourly_rows": 100263,
     "non_positive_rows_dropped": 0,
-    "months": 137,
+    "months": 138,
     "min_coverage": 0.95,
     "outlier_rule": {
       "series": {
@@ -489,7 +489,7 @@
       }
     ],
     "first_month": "2015-07",
-    "last_month": "2026-11",
+    "last_month": "2026-12",
     "zones": [
       "AE",
       "AEP",
@@ -513,12 +513,14 @@
       "RECO"
     ],
     "daily_min_hours": 20,
-    "days_in_daily_series": 4165,
-    "partial_months": []
+    "days_in_daily_series": 4172,
+    "partial_months": [
+      "2026-12"
+    ]
   },
   "fuel": {
     "min_coverage": 0.95,
-    "hourly_rows": 573052,
+    "hourly_rows": 574396,
     "codes_unmapped": [],
     "code_names": {
       "COL": "Coal",
@@ -541,7 +543,7 @@
       "WND": "wind"
     },
     "first_month": "2018-07",
-    "last_month": "2026-11"
+    "last_month": "2026-12"
   },
   "explorer": {
     "pjm": {
@@ -559,10 +561,10 @@
         "hourly_pjm_2025.json",
         "hourly_pjm_2026.json"
       ],
-      "days": 4171,
-      "months": 137,
+      "days": 4178,
+      "months": 138,
       "first_hour_utc": "2015-07-01T05",
-      "last_hour_utc": "2026-11-30T22",
+      "last_hour_utc": "2026-12-07T22",
       "gen_first_hour_utc": "2018-07-01T05",
       "groups": [
         "gas",
@@ -576,15 +578,15 @@
       "gen_guard": "hourly value dropped when above 5 times that fuel code's 99.9th percentile of absolute values",
       "gen_hours_dropped": 0,
       "gen_hours_dropped_examples": [],
-      "demand_hours_present": 99963,
+      "demand_hours_present": 100131,
       "gen_group_hours_present": {
-        "gas": 71975,
-        "coal": 71970,
-        "nuclear": 71970,
-        "solar": 71968,
-        "wind": 71975,
-        "hydro": 71975,
-        "other": 71975
+        "gas": 72143,
+        "coal": 72138,
+        "nuclear": 72138,
+        "solar": 72136,
+        "wind": 72143,
+        "hydro": 72143,
+        "other": 72143
       },
       "has_923": false
     },
@@ -603,10 +605,10 @@
         "hourly_us_2025.json",
         "hourly_us_2026.json"
       ],
-      "days": 4171,
-      "months": 137,
+      "days": 4178,
+      "months": 138,
       "first_hour_utc": "2015-07-01T08",
-      "last_hour_utc": "2026-11-30T22",
+      "last_hour_utc": "2026-12-07T22",
       "gen_first_hour_utc": "2018-07-01T05",
       "groups": [
         "gas",
@@ -632,16 +634,16 @@
           "value_mw": 36426.0
         }
       ],
-      "demand_hours_present": 100095,
+      "demand_hours_present": 100263,
       "gen_group_hours_present": {
-        "gas": 73776,
-        "coal": 73776,
-        "nuclear": 73776,
-        "solar": 73776,
-        "wind": 73776,
-        "hydro": 73776,
-        "storage": 18261,
-        "other": 73776
+        "gas": 73944,
+        "coal": 73944,
+        "nuclear": 73944,
+        "solar": 73944,
+        "wind": 73944,
+        "hydro": 73944,
+        "storage": 18429,
+        "other": 73944
       },
       "has_923": true
     }
@@ -713,9 +715,9 @@
     "removed_since_baseline": 1271
   },
   "demand_us": {
-    "hourly_rows": 100095,
+    "hourly_rows": 100263,
     "non_positive_rows_dropped": 0,
-    "months": 137,
+    "months": 138,
     "min_coverage": 0.95,
     "outlier_rule": {
       "series": {
@@ -732,15 +734,17 @@
     "outlier_hours_dropped_pjm": 0,
     "outlier_hours": [],
     "first_month": "2015-07",
-    "last_month": "2026-11",
+    "last_month": "2026-12",
     "zones": [],
     "daily_min_hours": 20,
-    "days_in_daily_series": 4170,
-    "partial_months": []
+    "days_in_daily_series": 4177,
+    "partial_months": [
+      "2026-12"
+    ]
   },
   "fuel_us": {
     "min_coverage": 0.95,
-    "hourly_rows": 719356,
+    "hourly_rows": 722020,
     "codes_unmapped": [],
     "code_names": {
       "COL": "Coal",
@@ -779,7 +783,7 @@
       "WND": "wind"
     },
     "first_month": "2018-07",
-    "last_month": "2026-11"
+    "last_month": "2026-12"
   },
   "capgen": {
     "pjm": {
@@ -946,7 +950,7 @@
     },
     "us": "sum of balancing authorities, hours with >=90% of usual reporters",
     "us_overlap_ratio_median": 1.0,
-    "written_at_utc": "2026-11-30T23:28:00+00:00",
+    "written_at_utc": "2026-12-07T23:05:45+00:00",
     "files_present": [
       "bulk930_demand_hourly.csv.gz",
       "bulk930_demand_us_hourly.csv.gz",
@@ -954,7 +958,7 @@
       "bulk930_fuel_us_hourly.csv.gz"
     ]
   },
-  "built_at_utc": "2026-11-30T23:28:17+00:00",
+  "built_at_utc": "2026-12-07T23:05:59+00:00",
   "window_start": "2022-11-30",
   "baseline_window": [
     "2021-11",
